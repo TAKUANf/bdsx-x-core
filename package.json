@@ -1,0 +1,32 @@
+{
+  "name": "bdsx-x-core",
+  "version": "2.0.1",
+  "private": true,
+  "gypfile": false,
+  "description": "The native core of bdsx-x: BDSX for Bedrock Dedicated Server on node.js 22 (V8) through Node-API",
+  "scripts": {
+    "fetch:node": "node scripts/fetch-node.js",
+    "build": "node scripts/build.js",
+    "test": "node scripts/run-tests.js",
+    "prebuild:host": "node scripts/fetch-node.js",
+    "build:host": "node scripts/build-host.js",
+    "test:host": "node scripts/run-host-tests.js",
+    "prebuild:release": "node scripts/fetch-node.js",
+    "build:release": "node scripts/build-host.js --release",
+    "package": "python release/package-release.py dist-release release/bdsx-core-2.0.1.zip"
+  },
+  "dependencies": {
+    "colors": "1.4.0",
+    "source-map": "~0.6.1",
+    "tslib": "^2.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.2.2"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TAKUANf/bdsx-x-core.git"
+  }
+}

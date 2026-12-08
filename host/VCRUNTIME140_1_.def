@@ -1,0 +1,5 @@
+LIBRARY "VCRUNTIME140_1_.dll"
+EXPORTS
+    __CxxFrameHandler4
+    __NLG_Dispatch2
+    __NLG_Return2

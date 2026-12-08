@@ -1,0 +1,13 @@
+node_modules/
+build/
+build-host/
+build-release/
+dist/
+dist-release/
+third_party/
+release/*.zip
+*.log
+
+# compiled from the TypeScript next to them
+ts/**/*.js
+ts-host/*.js

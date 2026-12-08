@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "lib": ["es2020"],
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "alwaysStrict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noImplicitThis": true,
+    "resolveJsonModule": true,
+    "inlineSourceMap": true,
+    "importHelpers": true,
+    "experimentalDecorators": true,
+    "skipLibCheck": true,
+    "allowJs": false,
+    "baseUrl": ".",
+    "paths": {
+      "bdsx/*": ["ts/bdsx/*"]
+    }
+  },
+  "include": [
+    "ts/bdsx/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "upstream",
+    "build",
+    "ts/bdsx/asm/asmcode.d.ts"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "lib": ["es2020"],
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "alwaysStrict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noImplicitThis": true,
+    "resolveJsonModule": true,
+    "inlineSourceMap": true,
+    "importHelpers": true,
+    "experimentalDecorators": true,
+    "skipLibCheck": true,
+    "allowJs": false
+  },
+  "include": [
+    "ts-host/**/*.ts",
+    "ts/bdsx/externs/v8core-compat.d.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "upstream",
+    "build",
+    "build-host",
+    "third_party"
+  ]
+}
